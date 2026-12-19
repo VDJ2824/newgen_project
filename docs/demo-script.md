@@ -1,8 +1,10 @@
 # Demonstration script
 
-Suggested length: 8–10 minutes. Open `demo.pptx` in slide-show mode; the speaker notes contain the steps and explanations for each slide. Keep Terminal and a text editor available for the live section.
+Suggested length: 10–15 minutes; shorten the screenshot section as needed. Open `demo.pptx` in slide-show mode; the speaker notes contain the steps and explanations for each slide. Keep Terminal and a text editor available for the live section.
 
 The slides use recorded fictional test data. The customer/application IDs and unique reference shown there belong to that recorded run. During a fresh live demo, use the IDs your console returns and a new mobile/reference.
+
+The deck starts with four introduction slides. Slides 5–20 contain labeled spaces for your own terminal captures; slide 21 closes the presentation. Add screenshots before presenting. See `screenshots-guide.md` for the slide-to-option mapping.
 
 ## Before presenting
 
@@ -20,7 +22,7 @@ The slides use recorded fictional test data. The customer/application IDs and un
 
 ## Live walkthrough
 
-### 1. Customer and draft — slide 3
+### 1. Customer and draft — slides 5–6
 
 Choose **1** and create a customer with fictional name/address, DOB `1996-10-26`, a unique mobile and KYC `TEST_ID` / `FICTIONAL-001`. Save the customer ID.
 
@@ -40,13 +42,13 @@ Save the application ID. Option **4** can demonstrate a draft edit before submis
 
 Say: “The draft saves the captured inputs. Business eligibility is assessed on submission.”
 
-### 2. Eligibility — slide 4
+### 2. Eligibility — slide 7
 
 Choose **5** and enter the application ID. Confirm EMI **INR 8,884.88**, FOIR **46.28%**, and eligibility true.
 
 Choose **9** to show the saved assessment/history. Explain that income 30000 and obligations 7000 would fail. The exact 50% and just-above cases in the slide are also covered by calculation tests; there is no need to manually alter a submitted application.
 
-### 3. Decisions and Application Form — slide 5
+### 3. Decisions and Application Form — slides 8–9
 
 Choose **6**, application ID, `A`. Choose **7**, same ID, `A`.
 
@@ -54,7 +56,7 @@ Open the generated `output/application_form_<application-number>.txt` in a text 
 
 Say: “Credit confirmation commits the approval before writing the file. If the file write fails, the saved approval can regenerate it.”
 
-### 4. Disbursement and EXIT — slide 6
+### 4. Disbursement and EXIT — slides 10–11 and 19
 
 Choose **8**, enter the ID and a new unique reference. Show the amount/reference confirmation.
 
@@ -62,11 +64,11 @@ Choose **13** to run core push immediately, then **9** to show EXIT and audit tr
 
 Say: “The disbursement insert, status and history are one transaction. The later core push uses a separate transaction and can retry after failure.”
 
-### 5. Reports — slide 7
+### 5. Reports — slides 12–17
 
 Choose **11**. Show the register filtered by PERSONAL / EXIT, then pipeline and disbursement reports. Use a date range containing your demo's business date. Briefly identify the overdue, no-disbursement and repeat-applicant reports.
 
-### 6. Review utility and CSV — slide 8
+### 6. Review utility and CSV — slide 18
 
 Choose **12** and open the returned CSV path. Choose **12** again, then **15** to inspect saved utility runs.
 
@@ -74,7 +76,7 @@ A newly submitted review is not overdue. To demonstrate the three-day case, use 
 
 The verified isolated run processed six pending reviews. The first invocation created four new alerts and the second created zero. The existing alerts account for the remaining pending reviews.
 
-### 7. Explain the implementation — slides 9–11
+### 7. Explain the implementation — slides 3–4 and 19
 
 Show `LoanService.disburse`, `Database.transaction`, and the unique keys in `schema.sql` if asked. Mention that the submitted project was clean-built and tested on Java 17: 20 passing tests and eight console JVM launches.
 

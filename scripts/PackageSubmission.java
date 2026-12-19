@@ -10,6 +10,7 @@ public final class PackageSubmission {
   private static boolean include(Path relative) {
     String name = relative.toString().replace('\\', '/');
     return !relative.getFileName().toString().equals(".DS_Store")
+        && !relative.getFileName().toString().startsWith("~$")
         && !name.endsWith(".py")
         && !name.equals("docs/briefs/user-request.txt")
         && !name.equals("docs/deck-layout.json")

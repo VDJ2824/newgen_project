@@ -136,7 +136,8 @@ It exercises both products and all six report families across eight JVM launches
 - `docs/requirements-checklist.md`: coverage against both assignment PDFs
 - `schema.sql` and `reports.sql`: schema and parameterized report queries
 - `docs/design.md`, `docs/er-diagram.md`, `docs/test-cases.md`: design and testing documents
-- `docs/demo.pptx`: demonstration slides with speaker notes
+- `docs/demo.pptx`: introduction, editable terminal-screenshot spaces and closing slide
+- `docs/screenshots-guide.md`: which tested options belong on each screenshot slide
 - `docs/demo-script.md`: live walkthrough and common questions
 - `docs/examples/`: fictional generated form and CSV samples
 

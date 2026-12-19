@@ -59,7 +59,7 @@ Evidence: [console-smoke.txt](console-smoke.txt). The fictional generated form/C
 
 The executable JAR is rebuilt before `scripts/PackageSubmission.java` creates the archive. Archive content checks exclude credentials, local tools, runtime output, build prompts, editor metadata, Python scripts and preview files. The final archive is also extracted for a standalone source build and a packaged startup/menu check; its result is saved in `archive-verification.txt`. The full MySQL suite and eight-process smoke described above run from the project directory, not from that extraction.
 
-The design document and PERSONAL walkthrough in `demo-script.md` name the actual classes/methods for submission, credit approval, disbursement and core push. The PowerPoint's counts, examples and speaker notes are updated for typed models, named actions, the review batch and core ID queue. The saved slides are reopened/rendered with Apache POI; geometry/text checks and changed-slide PNG inspection pass.
+The design document and PERSONAL walkthrough in `demo-script.md` name the actual classes/methods for submission, credit approval, disbursement and core push. The PowerPoint now has four introduction slides, sixteen labeled screenshot slides and a closing slide. Screenshot spaces are intentionally empty for the presenter's own terminal captures; no screenshots are fabricated. Speaker notes retain the workflow and code pointers. The saved 21-slide PPTX is reopened/rendered with Apache POI; geometry/text checks and slide PNG inspection pass.
 
 ## Limits
 
