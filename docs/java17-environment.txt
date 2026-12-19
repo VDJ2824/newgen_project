@@ -1,5 +1,0 @@
-Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)
-Maven home: /Users/varimadudeja/VD28/loan-origination/.local-work/apache-maven-3.9.9
-Java version: 17.0.21.1, vendor: Eclipse Adoptium, runtime: /Users/varimadudeja/VD28/loan-origination/.local-work/java17/Contents/Home
-Default locale: en_IN, platform encoding: UTF-8
-OS name: "mac os x", version: "27.0.1", arch: "aarch64", family: "mac"

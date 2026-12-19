@@ -1,0 +1,21 @@
+/target/
+/config.properties
+/output/
+*.log
+/submission.zip
+/.local-work/
+
+.DS_Store
+/submission.zip.tmp
+
+# Presentation/editor temporary files
+~$*
+*.swp
+*.swo
+
+# Local presentation authoring and build notes
+/docs/deck-previews/
+/docs/deck-layout.json
+/docs/relocation-build.txt
+/docs/java17-environment.txt
+/docs/briefs/user-request.txt
