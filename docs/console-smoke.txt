@@ -1,0 +1,1126 @@
+Java-only packaged console demo: PASS. 8 separate JVM launches; persisted workflow through EXIT.
+Java runtime: 17.0.21.1
+PERSONAL and EDUCATION; customer searches; draft edit; eligibility; decisions; form; disbursement; core push; six reports; overdue CSV; repeat alert safety; restart.
+Customer ID 21; application ID 24; fictional mobile 9799332827.
+
+--- JVM launch 1 ---
+Operator code: Business date: 2026-10-26 | INR | fictional demo data only
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Name: DOB YYYY-MM-DD: 10-digit mobile: Address: KYC type: KYC number (fictional in demo): Customer ID: 21
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: 
+--- JVM launch 2 ---
+Operator code: Business date: 2026-10-26 | INR | fictional demo data only
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Search field customer_id / name / mobile: Search value: customer_id: 21
+name: Fictional Java Demo
+date_of_birth: 1996-10-26
+mobile: 9799332827
+address: 123 Fictional Java Lane
+kyc_type: TEST_ID
+kyc_number: FICTIONAL-JAVA
+
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Search field customer_id / name / mobile: Search value: customer_id: 21
+name: Fictional Java Demo
+date_of_birth: 1996-10-26
+mobile: 9799332827
+address: 123 Fictional Java Lane
+kyc_type: TEST_ID
+kyc_number: FICTIONAL-JAVA
+
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Search field customer_id / name / mobile: Search value: customer_id: 21
+name: Fictional Java Demo
+date_of_birth: 1996-10-26
+mobile: 9799332827
+address: 123 Fictional Java Lane
+kyc_type: TEST_ID
+kyc_number: FICTIONAL-JAVA
+
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Customer ID: Product PERSONAL / EDUCATION: Branch code: Branch name: Requested INR: Whole months: Monthly income INR: Existing obligations INR: Application ID: 24
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: 
+--- JVM launch 3 ---
+Operator code: Business date: 2026-10-26 | INR | fictional demo data only
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: Product PERSONAL / EDUCATION: Branch code: Branch name: Requested INR: Whole months: Monthly income INR: Existing obligations INR: Draft saved
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: Eligible: true | EMI: INR 8,884.88 | FOIR: 46.28%
+Resulting status: UNDER_REVIEW
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: A approve / R reject: Decision committed
+Resulting status: CREDIT_APPROVAL
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: A approve / R reject: Decision committed
+Resulting status: APPROVED
+/Users/varimadudeja/VD28/loan-origination/output/smoke/application_form_NG-8e086ab8-d9ea-4565-9acd-ff569799c173.txt
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: Unique disbursement reference: application_number: NG-8e086ab8-d9ea-4565-9acd-ff569799c173
+customer: Fictional Java Demo
+amount: INR 1,00,000.00
+reference: JAVA-9799332827
+disbursed_at: 2026-10-26T21:25:47.469480
+Resulting status: DISBURSED
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Core records pushed: 1
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: application_id: 24
+application_number: NG-8e086ab8-d9ea-4565-9acd-ff569799c173
+customer_id: 21
+name: Fictional Java Demo
+date_of_birth: 1996-10-26
+mobile: 9799332827
+address: 123 Fictional Java Lane
+kyc_type: TEST_ID
+kyc_number: FICTIONAL-JAVA
+product: PERSONAL
+branch_code: JAVA01
+branch_name: Fictional Java Branch
+requested_amount: INR 1,00,000.00
+tenure_months: 12
+monthly_income: INR 30,000.00
+existing_monthly_obligations: INR 5,000.00
+annual_interest_rate: 12.00%
+proposed_emi: INR 8,884.88
+foir_percentage: 46.28%
+eligible: true
+eligibility_reasons: 
+assessment_age: 30
+status: EXIT
+created_at: 2026-10-26T21:25:46.658775
+submitted_at: 2026-10-26T21:25:47.348444
+decided_at: 2026-10-26T21:25:47.415522
+reviewer_code: JAVA_DEMO
+credit_code: JAVA_DEMO
+decision_reason: Approved
+approved_amount: INR 1,00,000.00
+approved_tenure: 12
+History
+history_id: 89
+application_id: 24
+action: CREATE
+old_status: N/A
+new_status: DRAFT
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:46.662748
+remarks: Draft captured
+
+history_id: 90
+application_id: 24
+action: EDIT
+old_status: DRAFT
+new_status: DRAFT
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:47.317834
+remarks: Draft inputs updated
+
+history_id: 91
+application_id: 24
+action: SUBMIT
+old_status: DRAFT
+new_status: UNDER_REVIEW
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:47.351822
+remarks: Eligibility recorded
+
+history_id: 92
+application_id: 24
+action: REVIEW_DECISION
+old_status: UNDER_REVIEW
+new_status: CREDIT_APPROVAL
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:47.391552
+remarks: Approved
+
+history_id: 93
+application_id: 24
+action: CREDIT_DECISION
+old_status: CREDIT_APPROVAL
+new_status: APPROVED
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:47.418154
+remarks: Approved
+
+history_id: 94
+application_id: 24
+action: DISBURSE
+old_status: APPROVED
+new_status: DISBURSED
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:47.472841
+remarks: Full amount; reference JAVA-9799332827
+
+history_id: 95
+application_id: 24
+action: CORE_PUSH_START
+old_status: DISBURSED
+new_status: CORE_BANKING_PUSH
+performed_by: SYSTEM
+performed_at: 2026-10-26T21:25:47.538400
+remarks: Push started
+
+history_id: 96
+application_id: 24
+action: CORE_PUSH_COMPLETE
+old_status: CORE_BANKING_PUSH
+new_status: EXIT
+performed_by: SYSTEM
+performed_at: 2026-10-26T21:25:47.545109
+remarks: Core record saved
+
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: application_number: NG-8e086ab8-d9ea-4565-9acd-ff569799c173
+customer: Fictional Java Demo
+amount: INR 1,00,000.00
+reference: JAVA-9799332827
+disbursed_at: 2026-10-26T21:25:47.469480
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: /Users/varimadudeja/VD28/loan-origination/output/smoke/application_form_NG-8e086ab8-d9ea-4565-9acd-ff569799c173.txt
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: 
+--- JVM launch 4 ---
+Operator code: Business date: 2026-10-26 | INR | fictional demo data only
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Customer ID: Product PERSONAL / EDUCATION: Branch code: Branch name: Requested INR: Whole months: Monthly income INR: Existing obligations INR: Application ID: 25
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: 
+--- JVM launch 5 ---
+Operator code: Business date: 2026-10-26 | INR | fictional demo data only
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: Eligible: true | EMI: INR 1,660.12 | FOIR: 11.07%
+Resulting status: UNDER_REVIEW
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: A approve / R reject: Rejection reason: Decision committed
+Resulting status: REJECTED
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: application_id: 25
+application_number: NG-cd01bf72-d9cd-4dfc-82db-dc4236fff7dd
+customer_id: 21
+name: Fictional Java Demo
+date_of_birth: 1996-10-26
+mobile: 9799332827
+address: 123 Fictional Java Lane
+kyc_type: TEST_ID
+kyc_number: FICTIONAL-JAVA
+product: EDUCATION
+branch_code: JAVA02
+branch_name: Fictional Education Branch
+requested_amount: INR 1,00,000.00
+tenure_months: 84
+monthly_income: INR 15,000.00
+existing_monthly_obligations: INR 0.00
+annual_interest_rate: 10.00%
+proposed_emi: INR 1,660.12
+foir_percentage: 11.07%
+eligible: true
+eligibility_reasons: 
+assessment_age: 30
+status: REJECTED
+created_at: 2026-10-26T21:25:48.179261
+submitted_at: 2026-10-26T21:25:49.100263
+decided_at: 2026-10-26T21:25:49.291162
+reviewer_code: JAVA_DEMO
+credit_code: N/A
+decision_reason: Fictional reviewer rejection
+approved_amount: N/A
+approved_tenure: N/A
+History
+history_id: 97
+application_id: 25
+action: CREATE
+old_status: N/A
+new_status: DRAFT
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:48.181650
+remarks: Draft captured
+
+history_id: 98
+application_id: 25
+action: SUBMIT
+old_status: DRAFT
+new_status: UNDER_REVIEW
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:49.112446
+remarks: Eligibility recorded
+
+history_id: 99
+application_id: 25
+action: REVIEW_DECISION
+old_status: UNDER_REVIEW
+new_status: REJECTED
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:49.294531
+remarks: Fictional reviewer rejection
+
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Customer ID: Product PERSONAL / EDUCATION: Branch code: Branch name: Requested INR: Whole months: Monthly income INR: Existing obligations INR: Application ID: 26
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: 
+--- JVM launch 6 ---
+Operator code: Business date: 2026-10-26 | INR | fictional demo data only
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: Eligible: false | EMI: INR 8,884.88 | FOIR: 52.95%
+FOIR exceeds 50%
+Resulting status: REJECTED
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: application_id: 26
+application_number: NG-6af8b123-5952-46ce-a6ec-07cb10ccf4f9
+customer_id: 21
+name: Fictional Java Demo
+date_of_birth: 1996-10-26
+mobile: 9799332827
+address: 123 Fictional Java Lane
+kyc_type: TEST_ID
+kyc_number: FICTIONAL-JAVA
+product: PERSONAL
+branch_code: JAVA01
+branch_name: Fictional Java Branch
+requested_amount: INR 1,00,000.00
+tenure_months: 12
+monthly_income: INR 30,000.00
+existing_monthly_obligations: INR 7,000.00
+annual_interest_rate: 12.00%
+proposed_emi: INR 8,884.88
+foir_percentage: 52.95%
+eligible: false
+eligibility_reasons: FOIR exceeds 50%
+assessment_age: 30
+status: REJECTED
+created_at: 2026-10-26T21:25:49.538136
+submitted_at: 2026-10-26T21:25:50.385029
+decided_at: 2026-10-26T21:25:50.401168
+reviewer_code: N/A
+credit_code: N/A
+decision_reason: FOIR exceeds 50%
+approved_amount: N/A
+approved_tenure: N/A
+History
+history_id: 100
+application_id: 26
+action: CREATE
+old_status: N/A
+new_status: DRAFT
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:49.545656
+remarks: Draft captured
+
+history_id: 101
+application_id: 26
+action: SUBMIT
+old_status: DRAFT
+new_status: UNDER_REVIEW
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:50.395931
+remarks: Eligibility recorded
+
+history_id: 102
+application_id: 26
+action: AUTO_REJECT
+old_status: UNDER_REVIEW
+new_status: REJECTED
+performed_by: SYSTEM
+performed_at: 2026-10-26T21:25:50.407810
+remarks: FOIR exceeds 50%
+
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Customer ID: Product PERSONAL / EDUCATION: Branch code: Branch name: Requested INR: Whole months: Monthly income INR: Existing obligations INR: Application ID: 27
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: 
+--- JVM launch 7 ---
+Operator code: Business date: 2026-10-26 | INR | fictional demo data only
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: Eligible: true | EMI: INR 8,884.88 | FOIR: 46.28%
+Resulting status: UNDER_REVIEW
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: 
+--- JVM launch 8 ---
+Operator code: Business date: 2026-10-29 | INR | fictional demo data only
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: application_id: 24
+application_number: NG-8e086ab8-d9ea-4565-9acd-ff569799c173
+customer_id: 21
+name: Fictional Java Demo
+date_of_birth: 1996-10-26
+mobile: 9799332827
+address: 123 Fictional Java Lane
+kyc_type: TEST_ID
+kyc_number: FICTIONAL-JAVA
+product: PERSONAL
+branch_code: JAVA01
+branch_name: Fictional Java Branch
+requested_amount: INR 1,00,000.00
+tenure_months: 12
+monthly_income: INR 30,000.00
+existing_monthly_obligations: INR 5,000.00
+annual_interest_rate: 12.00%
+proposed_emi: INR 8,884.88
+foir_percentage: 46.28%
+eligible: true
+eligibility_reasons: 
+assessment_age: 30
+status: EXIT
+created_at: 2026-10-26T21:25:46.658775
+submitted_at: 2026-10-26T21:25:47.348444
+decided_at: 2026-10-26T21:25:47.415522
+reviewer_code: JAVA_DEMO
+credit_code: JAVA_DEMO
+decision_reason: Approved
+approved_amount: INR 1,00,000.00
+approved_tenure: 12
+History
+history_id: 89
+application_id: 24
+action: CREATE
+old_status: N/A
+new_status: DRAFT
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:46.662748
+remarks: Draft captured
+
+history_id: 90
+application_id: 24
+action: EDIT
+old_status: DRAFT
+new_status: DRAFT
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:47.317834
+remarks: Draft inputs updated
+
+history_id: 91
+application_id: 24
+action: SUBMIT
+old_status: DRAFT
+new_status: UNDER_REVIEW
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:47.351822
+remarks: Eligibility recorded
+
+history_id: 92
+application_id: 24
+action: REVIEW_DECISION
+old_status: UNDER_REVIEW
+new_status: CREDIT_APPROVAL
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:47.391552
+remarks: Approved
+
+history_id: 93
+application_id: 24
+action: CREDIT_DECISION
+old_status: CREDIT_APPROVAL
+new_status: APPROVED
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:47.418154
+remarks: Approved
+
+history_id: 94
+application_id: 24
+action: DISBURSE
+old_status: APPROVED
+new_status: DISBURSED
+performed_by: JAVA_DEMO
+performed_at: 2026-10-26T21:25:47.472841
+remarks: Full amount; reference JAVA-9799332827
+
+history_id: 95
+application_id: 24
+action: CORE_PUSH_START
+old_status: DISBURSED
+new_status: CORE_BANKING_PUSH
+performed_by: SYSTEM
+performed_at: 2026-10-26T21:25:47.538400
+remarks: Push started
+
+history_id: 96
+application_id: 24
+action: CORE_PUSH_COMPLETE
+old_status: CORE_BANKING_PUSH
+new_status: EXIT
+performed_by: SYSTEM
+performed_at: 2026-10-26T21:25:47.545109
+remarks: Core record saved
+
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Application ID: application_number: NG-8e086ab8-d9ea-4565-9acd-ff569799c173
+customer: Fictional Java Demo
+amount: INR 1,00,000.00
+reference: JAVA-9799332827
+disbursed_at: 2026-10-26T21:25:47.469480
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Result[processed=6, alerts=4, csv=/Users/varimadudeja/VD28/loan-origination/output/smoke/pending_reviews_20261029.csv]
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Result[processed=6, alerts=0, csv=/Users/varimadudeja/VD28/loan-origination/output/smoke/pending_reviews_20261029.csv]
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Report 1 Register | 2 Pipeline | 3 Disbursement | 4 Overdue | 5 No disbursement | 6 Repeat applicants: Product (blank = all): Status (blank = all): application_number: NG-eddc3eae-89ff-4ab5-8015-b29f83322733
+customer: Fictional Demo
+product: PERSONAL
+requested_amount: INR 1,00,000.00
+proposed_emi: INR 8,884.88
+status: EXIT
+submitted_at: 2026-10-26T21:23:44.811989
+
+application_number: NG-8fc70949-eab9-4651-8011-ef514ba1cc34
+customer: Fictional Demo
+product: PERSONAL
+requested_amount: INR 1,00,000.00
+proposed_emi: INR 8,884.88
+status: EXIT
+submitted_at: 2026-10-26T21:23:46.961731
+
+application_number: NG-a6e47883-9fae-4d8f-89bb-5ec44e790ebd
+customer: Fictional Demo
+product: PERSONAL
+requested_amount: INR 1,00,000.00
+proposed_emi: INR 8,884.88
+status: EXIT
+submitted_at: 2026-10-26T21:23:47.004197
+
+application_number: NG-20352b55-e0e5-4db4-a859-35d4e527b98f
+customer: Fictional Demo
+product: PERSONAL
+requested_amount: INR 1,00,000.00
+proposed_emi: INR 8,884.88
+status: EXIT
+submitted_at: 2026-10-26T21:23:47.143529
+
+application_number: NG-6dc08608-315e-4842-b18b-557b5f37eb20
+customer: Fictional Demo
+product: PERSONAL
+requested_amount: INR 1,00,000.00
+proposed_emi: INR 8,884.88
+status: EXIT
+submitted_at: 2026-10-26T21:23:47.617875
+
+application_number: NG-8ae6e692-786f-42bc-86fd-402d99596561
+customer: Fictional Demo
+product: PERSONAL
+requested_amount: INR 1,00,000.00
+proposed_emi: INR 8,884.88
+status: EXIT
+submitted_at: 2026-10-26T21:23:48.085226
+
+application_number: NG-8e086ab8-d9ea-4565-9acd-ff569799c173
+customer: Fictional Java Demo
+product: PERSONAL
+requested_amount: INR 1,00,000.00
+proposed_emi: INR 8,884.88
+status: EXIT
+submitted_at: 2026-10-26T21:25:47.348444
+
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Report 1 Register | 2 Pipeline | 3 Disbursement | 4 Overdue | 5 No disbursement | 6 Repeat applicants: product: EDUCATION
+status: REJECTED
+application_count: 2
+total_requested: INR 1,00,000.00
+
+product: EDUCATION
+status: UNDER_REVIEW
+application_count: 1
+total_requested: INR 1,00,000.00
+
+product: PERSONAL
+status: APPROVED
+application_count: 3
+total_requested: INR 3,00,000.00
+
+product: PERSONAL
+status: DRAFT
+application_count: 3
+total_requested: INR 3,00,000.00
+
+product: PERSONAL
+status: EXIT
+application_count: 7
+total_requested: INR 7,00,000.00
+
+product: PERSONAL
+status: REJECTED
+application_count: 4
+total_requested: INR 4,00,000.00
+
+product: PERSONAL
+status: UNDER_REVIEW
+application_count: 5
+total_requested: INR 5,00,000.00
+
+branch_code: BR01
+branch_name: Demo Branch
+product: PERSONAL
+application_count: 19
+total_requested: INR 19,00,000.00
+
+branch_code: BR02
+branch_name: Test
+product: EDUCATION
+application_count: 1
+total_requested: INR 0.00
+
+branch_code: ED01
+branch_name: Education Branch
+product: EDUCATION
+application_count: 1
+total_requested: INR 1,00,000.00
+
+branch_code: JAVA01
+branch_name: Fictional Java Branch
+product: PERSONAL
+application_count: 3
+total_requested: INR 3,00,000.00
+
+branch_code: JAVA02
+branch_name: Fictional Education Branch
+product: EDUCATION
+application_count: 1
+total_requested: INR 1,00,000.00
+
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Report 1 Register | 2 Pipeline | 3 Disbursement | 4 Overdue | 5 No disbursement | 6 Repeat applicants: From YYYY-MM-DD: Through YYYY-MM-DD (inclusive): daily overall
+period: 2026-10-26
+disbursement_count: 7
+total_disbursed: INR 7,00,000.00
+
+daily by branch
+branch_code: BR01
+branch_name: Demo Branch
+period: 2026-10-26
+disbursement_count: 6
+total_disbursed: INR 6,00,000.00
+
+branch_code: JAVA01
+branch_name: Fictional Java Branch
+period: 2026-10-26
+disbursement_count: 1
+total_disbursed: INR 1,00,000.00
+
+monthly overall
+period: 2026-10
+disbursement_count: 7
+total_disbursed: INR 7,00,000.00
+
+monthly by branch
+branch_code: BR01
+branch_name: Demo Branch
+period: 2026-10
+disbursement_count: 6
+total_disbursed: INR 6,00,000.00
+
+branch_code: JAVA01
+branch_name: Fictional Java Branch
+period: 2026-10
+disbursement_count: 1
+total_disbursed: INR 1,00,000.00
+
+quarterly overall
+period: 2026-Q4
+disbursement_count: 7
+total_disbursed: INR 7,00,000.00
+
+quarterly by branch
+branch_code: BR01
+branch_name: Demo Branch
+period: 2026-Q4
+disbursement_count: 6
+total_disbursed: INR 6,00,000.00
+
+branch_code: JAVA01
+branch_name: Fictional Java Branch
+period: 2026-Q4
+disbursement_count: 1
+total_disbursed: INR 1,00,000.00
+
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Report 1 Register | 2 Pipeline | 3 Disbursement | 4 Overdue | 5 No disbursement | 6 Repeat applicants: application_number: NG-4ddb3dde-25a0-43e3-8b4f-c52b79bddda2
+customer: Fictional Demo
+requested_amount: INR 1,00,000.00
+days_waiting: 6
+
+application_number: NG-c05ed68b-5c72-4116-b04e-02a3783e781a
+customer: Fictional Demo
+requested_amount: INR 1,00,000.00
+days_waiting: 6
+
+application_number: NG-fe97429d-d9ea-4c5d-bcf2-b808611310d5
+customer: Fictional Demo
+requested_amount: INR 1,00,000.00
+days_waiting: 5
+
+application_number: NG-db7c9da2-31b0-463a-8f4c-9d33be399361
+customer: Fictional Demo
+requested_amount: INR 1,00,000.00
+days_waiting: 3
+
+application_number: NG-5b0e720f-76ad-4144-ac56-ff1d9bd9857a
+customer: Fictional Demo
+requested_amount: INR 1,00,000.00
+days_waiting: 3
+
+application_number: NG-047e7ff0-a2aa-4b7b-89d8-02e7af258dce
+customer: Fictional Java Demo
+requested_amount: INR 1,00,000.00
+days_waiting: 3
+
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Report 1 Register | 2 Pipeline | 3 Disbursement | 4 Overdue | 5 No disbursement | 6 Repeat applicants: customer_id: 1
+name: Fictional Demo
+mobile: 9100000001
+
+customer_id: 2
+name: Fictional Demo
+mobile: 9100000002
+
+customer_id: 7
+name: Fictional Demo
+mobile: 9100000007
+
+customer_id: 9
+name: Fictional Demo
+mobile: 9100000009
+
+customer_id: 10
+name: Fictional Demo
+mobile: 9100000010
+
+customer_id: 11
+name: Fictional Demo
+mobile: 9100000011
+
+customer_id: 12
+name: Fictional Demo
+mobile: 9100000012
+
+customer_id: 13
+name: Fictional Demo
+mobile: 9100000013
+
+customer_id: 14
+name: Fictional Demo
+mobile: 9100000014
+
+customer_id: 18
+name: Fictional Demo
+mobile: 9100000017
+
+customer_id: 19
+name: Fictional Demo
+mobile: 9100000018
+
+customer_id: 20
+name: Fictional Demo
+mobile: 9100000019
+
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: Report 1 Register | 2 Pipeline | 3 Disbursement | 4 Overdue | 5 No disbursement | 6 Repeat applicants: customer_id: 4
+name: Fictional Demo
+application_count: 2
+total_requested: INR 2,00,000.00
+
+customer_id: 7
+name: Fictional Demo
+application_count: 2
+total_requested: INR 2,00,000.00
+
+customer_id: 8
+name: Fictional Demo
+application_count: 2
+total_requested: INR 2,00,000.00
+
+customer_id: 21
+name: Fictional Java Demo
+application_count: 4
+total_requested: INR 4,00,000.00
+
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: run_id: 22
+utility_name: REVIEW
+started_at: 2026-10-29T21:25:52.519864
+completed_at: 2026-10-29T21:25:52.626617
+result: SUCCESS
+applications_processed: 6
+alerts_created: 0
+error_message: N/A
+
+run_id: 21
+utility_name: REVIEW
+started_at: 2026-10-29T21:25:52.368596
+completed_at: 2026-10-29T21:25:52.462055
+result: SUCCESS
+applications_processed: 6
+alerts_created: 4
+error_message: N/A
+
+run_id: 20
+utility_name: CORE_PUSH
+started_at: 2026-10-29T21:25:52.229012
+completed_at: 2026-10-29T21:25:52.325646
+result: SUCCESS
+applications_processed: 0
+alerts_created: 0
+error_message: N/A
+
+run_id: 19
+utility_name: CORE_PUSH
+started_at: 2026-10-26T21:25:51.240290
+completed_at: 2026-10-26T21:25:51.648032
+result: SUCCESS
+applications_processed: 0
+alerts_created: 0
+error_message: N/A
+
+run_id: 18
+utility_name: CORE_PUSH
+started_at: 2026-10-26T21:25:50.301882
+completed_at: 2026-10-26T21:25:50.468149
+result: SUCCESS
+applications_processed: 0
+alerts_created: 0
+error_message: N/A
+
+run_id: 17
+utility_name: CORE_PUSH
+started_at: 2026-10-26T21:25:48.986636
+completed_at: 2026-10-26T21:25:49.285331
+result: SUCCESS
+applications_processed: 0
+alerts_created: 0
+error_message: N/A
+
+run_id: 16
+utility_name: CORE_PUSH
+started_at: 2026-10-26T21:25:48.145570
+completed_at: 2026-10-26T21:25:48.216481
+result: SUCCESS
+applications_processed: 0
+alerts_created: 0
+error_message: N/A
+
+run_id: 15
+utility_name: CORE_PUSH
+started_at: 2026-10-26T21:25:47.494608
+completed_at: 2026-10-26T21:25:47.566161
+result: SUCCESS
+applications_processed: 1
+alerts_created: 0
+error_message: N/A
+
+run_id: 14
+utility_name: CORE_PUSH
+started_at: 2026-10-26T21:25:47.275124
+completed_at: 2026-10-26T21:25:47.357015
+result: SUCCESS
+applications_processed: 0
+alerts_created: 0
+error_message: N/A
+
+run_id: 13
+utility_name: CORE_PUSH
+started_at: 2026-10-26T21:25:46.451296
+completed_at: 2026-10-26T21:25:46.610163
+result: SUCCESS
+applications_processed: 0
+alerts_created: 0
+error_message: N/A
+
+run_id: 12
+utility_name: CORE_PUSH
+started_at: 2026-10-26T21:25:45.424085
+completed_at: 2026-10-26T21:25:45.520950
+result: SUCCESS
+applications_processed: 0
+alerts_created: 0
+error_message: N/A
+
+run_id: 11
+utility_name: CORE_PUSH
+started_at: 2026-10-26T21:23:48.185072
+completed_at: 2026-10-26T21:23:48.198375
+result: SUCCESS
+applications_processed: 0
+alerts_created: 0
+error_message: N/A
+
+run_id: 10
+utility_name: CORE_PUSH
+started_at: 2026-10-26T21:23:48.130865
+completed_at: 2026-10-26T21:23:48.160783
+result: SUCCESS
+applications_processed: 2
+alerts_created: 0
+error_message: N/A
+
+run_id: 9
+utility_name: REVIEW
+started_at: 2026-10-26T21:23:47.847139
+completed_at: 2026-10-26T21:23:47.862822
+result: SUCCESS
+applications_processed: 4
+alerts_created: 0
+error_message: N/A
+
+run_id: 8
+utility_name: REVIEW
+started_at: 2026-10-26T21:23:47.812925
+completed_at: 2026-10-26T21:23:47.827803
+result: SUCCESS
+applications_processed: 4
+alerts_created: 1
+error_message: N/A
+
+run_id: 7
+utility_name: CORE_PUSH
+started_at: 2026-10-26T21:23:47.329818
+completed_at: 2026-10-26T21:23:47.344347
+result: SUCCESS
+applications_processed: 0
+alerts_created: 0
+error_message: N/A
+
+run_id: 6
+utility_name: CORE_PUSH
+started_at: 2026-10-26T21:23:47.263566
+completed_at: 2026-10-26T21:23:47.308814
+result: SUCCESS
+applications_processed: 3
+alerts_created: 0
+error_message: N/A
+
+run_id: 5
+utility_name: CORE_PUSH
+started_at: 2026-10-26T21:23:47.263591
+completed_at: 2026-10-26T21:23:47.309008
+result: SUCCESS
+applications_processed: 0
+alerts_created: 0
+error_message: N/A
+
+run_id: 4
+utility_name: CORE_PUSH
+started_at: 2026-10-26T21:23:47.186399
+completed_at: 2026-10-26T21:23:47.234934
+result: FAILED
+applications_processed: 0
+alerts_created: 0
+error_message: Application 4: Controlled core failure; Application 5: Controlled core failure; Application 7: Controlled core failure
+
+run_id: 3
+utility_name: REVIEW
+started_at: 2026-10-26T21:23:46.875483
+completed_at: 2026-10-26T21:23:46.905267
+result: SUCCESS
+applications_processed: 1
+alerts_created: 1
+error_message: N/A
+
+
+1 Create customer  2 Search customers  3 Create draft  4 Edit draft
+5 Submit  6 Review decision  7 Credit decision  8 Disburse
+9 Application + history  10 Disbursement details  11 Reports
+12 Run Utility Now  13 Run CoreDataPush  14 Generate Application Form
+15 Utility run log  0 Exit
+Choice: 

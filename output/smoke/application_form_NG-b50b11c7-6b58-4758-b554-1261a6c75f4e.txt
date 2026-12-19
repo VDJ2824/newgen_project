@@ -1,0 +1,21 @@
+NEWGEN MINI LOAN — APPLICATION FORM
+application_number: NG-b50b11c7-6b58-4758-b554-1261a6c75f4e
+product: PERSONAL
+branch_code: SM01
+branch_name: Fictional Branch
+name: Fictional Restart Demo
+date_of_birth: 1996-10-26
+mobile: 9318831886
+address: 123 Fictional Restart Lane
+kyc_type: TEST_ID
+kyc_number: FICTIONAL-SMOKE
+approved_amount: INR 1,00,000.00
+monthly_income: INR 30,000.00
+existing_monthly_obligations: INR 5,000.00
+proposed_emi: INR 8,884.88
+approved_tenure: 12
+annual_interest_rate: 12.000000
+foir_percentage: 46.28293333333333333333
+reviewer_code: SMOKE01
+credit_code: SMOKE01
+decided_at: 2026-10-26T16:36:58.645332

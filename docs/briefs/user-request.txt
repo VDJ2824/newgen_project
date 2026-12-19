@@ -1,0 +1,71 @@
+Build the Newgen Mini Loan Origination Application described in the two attached PDFs. Implement the required scope end to end as a menu-driven console application using Java 17, Maven, plain JDBC, and MySQL. Skip the optional web UI and REST API. Keep the code simple enough to explain in a campus assessment.
+
+Inspect the repository first and reuse any suitable structure. If it is empty, create a Maven project with model, service, DAO/repository, console, and utility packages. Use prepared statements, SQL joins and aggregation, database constraints, and explicit JDBC transactions. Keep business rules in services and database access in DAOs. Keep credentials outside source control.
+
+## 1. Customer and application capture
+
+- Create and search customers by ID, name, or mobile. Capture name, DOB, mobile, address, and basic KYC details. Address and KYC are needed for the core banking record. Use fictional data in demos.
+- Require a unique mobile number with exactly 10 digits. Reject future DOBs. Validate age at submission using completed years on the business date. Ages 21 through 60 are eligible.
+- Create a DRAFT application for an existing customer. Capture product, branch code and name, requested amount, tenure in whole months, monthly net income, and existing monthly obligations.
+- Allow edits to application inputs only in DRAFT. Let users view application details, eligibility results, and audit history.
+- Enforce at most one active application per customer per product at the database level, including concurrent attempts. Treat DRAFT, UNDER_REVIEW, CREDIT_APPROVAL, and APPROVED as active. Allow another application after rejection or successful disbursement, even if the core banking push is still pending.
+
+## 2. Eligibility assessment
+
+Use configurable product rules with these inclusive defaults:
+
+- PERSONAL: INR 50,000–5,00,000, tenure 12–60 months, minimum monthly net income INR 20,000, annual interest 12%.
+- EDUCATION: INR 1,00,000–10,00,000, tenure 12–84 months, minimum monthly net income INR 15,000, annual interest 10%. No co-borrower.
+- Require positive income and nonnegative obligations. Use INR and display amounts with Indian digit grouping and two decimal places.
+- Use BigDecimal for monetary calculations. Compute EMI as P × r × (1+r)^n / ((1+r)^n − 1), where r is annual interest divided by 12 and by 100. Round EMI to two decimal places before using it in FOIR.
+- Compute FOIR as (existing obligations + rounded EMI) / monthly net income × 100. Apply the inclusive 50% threshold before rounding FOIR for display so a result just above 50% cannot pass.
+- Store the inputs, interest rate applied, EMI, FOIR, eligibility decision, and all applicable failure reasons at submission. Show all failed rules together. For inputs that make a calculation undefined, report the relevant validation failure without inventing EMI or FOIR values.
+- Make the business date configurable, defaulting to today. Use the business date and current time for business timestamps.
+
+## 3. Workflow and audit history
+
+The PDFs use both stage names and status names. Use this explicit implementation mapping and document it in the README:
+
+DRAFT → UNDER_REVIEW → CREDIT_APPROVAL → APPROVED → DISBURSED → CORE_BANKING_PUSH → EXIT
+
+- Submission records the assessment and moves DRAFT to UNDER_REVIEW. Ineligible applications immediately continue to REJECTED within that same transaction, with both transitions recorded in history.
+- A reviewer can approve an UNDER_REVIEW application into CREDIT_APPROVAL or reject it with a nonblank reason.
+- At CREDIT_APPROVAL, the credit decision can reject with a nonblank reason or confirm approval. Approval preserves the requested amount and tenure. On confirmation, generate an Application Form containing applicant, loan, and approval details. A simple local text document is sufficient. Use a repeatable filename and allow regeneration from saved approval data if writing the file fails.
+- Only an APPROVED application can be disbursed. Disburse the full approved amount once, using a globally unique reference. In one transaction, insert the disbursement, change status to DISBURSED, and write history. Display application number, customer, amount, reference, and date. Keep the disbursement viewable through EXIT.
+- Reject invalid transitions and further manual changes after REJECTED or DISBURSED. Progression from DISBURSED to EXIT is system-controlled.
+- Record action, old status, new status, user or system code, timestamp, and remarks in application history. Keep submission, each decision, and disbursement atomic. Use row locking or guarded updates to prevent concurrent actions from applying the same transition twice.
+
+## 4. Schema and six SQL reports
+
+Provide schema.sql for customer, loan application, disbursement, application history, system alert, utility run, and NG_CORE_BANKING. Keep eligibility fields on the application. Add primary keys, foreign keys, and required constraints, including unique mobile, application number, disbursement reference, one disbursement per application, one alert per application and alert type, and one core banking entry per application.
+
+Put the parameterized report queries in reports.sql and expose all six through the console:
+
+1. Application register filtered by product and status. Show application number, customer, product, requested amount, EMI, status, and submission date.
+2. Product pipeline. Show count and sum of requested amounts grouped by product/status and by branch/product.
+3. Disbursement summary for a supplied date range. Show period, count, and total for daily, monthly, and quarterly views, including branch-wise breakdowns.
+4. Overdue reviews. Show current UNDER_REVIEW applications older than two calendar days, with customer, amount, and days waiting.
+5. Customers with at least one application and no disbursement across any of their applications. Return each customer once.
+6. Repeat applicants. Show customers with more than one application, their application count, and total requested amount. Use GROUP BY and HAVING.
+
+## 5. Background utilities
+
+- Use ScheduledExecutorService to run the review utility daily at a configurable time while the application is running. Check all UNDER_REVIEW applications. When the calendar-date difference from submission exceeds two days, create one persistent REVIEW_OVERDUE alert per application. Leave application status unchanged.
+- Export all pending reviews to pending_reviews_YYYYMMDD.csv with an OverdueFlag column. Expose “Run Utility Now” in the console using the same review logic. Record utility run times, outcome, processed count, alerts created, and any error.
+- Run CoreDataPush on startup and then at a configurable interval. Read pending work from the database so cases survive restarts. For each DISBURSED case, record CORE_BANKING_PUSH, insert into NG_CORE_BANKING, and move the case to EXIT in a single transaction with history. The core record must contain customer ID, application ID, customer name, address, DOB, KYC details, approved amount, disbursed amount, and disbursed date. On failure, leave the case retryable. Verify that repeated or concurrent runs produce one core banking record per successfully disbursed application.
+
+## 6. Verification and submission
+
+Deliver working source code, schema.sql, reports.sql, and a README with MySQL setup, configuration, run commands, and a short console walkthrough. Include the required design document, ER diagram, test case document, and a concise PowerPoint demo deck.
+
+Verify the happy path through EXIT and demonstrate these cases:
+
+- Both products’ amount and tenure boundaries and minimum income.
+- Ages 20, 21, 60, and 61. Duplicate mobile and duplicate active application.
+- PERSONAL loan of INR 1,00,000 for 12 months at 12% gives EMI INR 8,884.88. At income INR 30,000, obligations of INR 5,000 pass and INR 7,000 fail. Also verify FOIR exactly 50% and just above 50%.
+- Invalid transitions, missing rejection reason, and Application Form generation after credit approval.
+- Duplicate disbursement reference, repeated disbursement, and a controlled transaction failure that rolls back all related writes.
+- Review ages of exactly two and three calendar days, CSV output, and repeat runs without duplicate alerts.
+- Failed core banking push followed by successful retry, repeat push without duplicates, and persistence after restart.
+
+Run the build and the checks available in the environment. Report what actually passed and identify anything that could not be verified against MySQL. Finish with the commands to run the application and the paths to the submission files.
